@@ -1,0 +1,25 @@
+Task 2: Reproducible Release Build
+Step 5 - Timestamp repair
+
+Change:
+Replaced datetime.datetime.now().astimezone() with
+the documented 2.15.0 release date:
+2026-12-10T00:00:00+05:30
+
+First build SHA256:
+1760BD628FE97BBC138E7EE0C7C2CE5885178845D52AB579927545163D1F6691
+
+Second build SHA256:
+7B67269156AFE059B328A278B18968D4D9AB149F4003803BA77C755216BC2CC6
+
+First timestamp:
+2026-12-10T00:00:00+05:30
+
+Second timestamp:
+2026-12-10T00:00:00+05:30
+
+Timestamp result: STABLE
+Archive result: DIFFERENT
+
+Remaining cause:
+Random UUID and machine-dependent build metadata.
